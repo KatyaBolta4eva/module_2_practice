@@ -1,12 +1,36 @@
-# React + Vite
+области хранения данных:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- база данных на json-server
+- BFF (backend for frontend)
+- redux store
 
-Currently, two official plugins are available:
+сущности приложения:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- пользователь: БД (список пользователей), BFF (сессия текущего), store (отображение в браузере)
+- роль пользователя: БД (список статей), BFF (сессия пользователя с ролью), store (использование на клиенте)
+- статья: БД (список статей), store (отображение в браузере)
+- комментарии: БД (список комментариев), store (отображение в браузере)
 
-## Expanding the ESLint configuration
+таблицы БД:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- пользователи - users: id/ login / password / registed_at / role_id
+- роли - roles: id / name
+- статьи - posts: id / title / image_url / content / published_at
+- комментарии - comments: id / author_id/ post_id/ content
+
+схема состояний на BFF:
+
+- сессия текущего пользователя: login / password / role
+
+схема для redux store (на клиенте):
+
+- user: id/ login / roleId
+- posts: массив post: id / title / imageUrl / publishedAt / commentsCount
+- post: id / title / imageUrl / publishedAt / comments: массив comment: id / author / content / publishedAt
+- users: массив user: id/ login / password / registedAt / role  
+
+
+
+
+
+
