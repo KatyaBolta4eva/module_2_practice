@@ -43,7 +43,7 @@ const FooterContainer = ({ className }) => {
 					{new Date().toLocaleString('ru', { day: 'numeric', month: 'long' })}
 				</div>
 				<div>
-					{temperature} градусов, скорость ветра {windSpeed} км/ч
+					{temperature} °C, скорость ветра {windSpeed} км/ч
 				</div>
 			</div>
 		</div>

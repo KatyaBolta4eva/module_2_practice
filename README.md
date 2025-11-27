@@ -24,10 +24,10 @@
 
 схема для redux store (на клиенте):
 
-- user: id/ login / roleId
+- user: id/ login / roleId / session
 - posts: массив post: id / title / imageUrl / publishedAt / commentsCount
 - post: id / title / imageUrl / publishedAt / comments: массив comment: id / author / content / publishedAt
-- users: массив user: id/ login / password / registedAt / role  
+- users: массив user: id/ login / password / registedAt / role
 
 
 
