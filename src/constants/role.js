@@ -4,3 +4,4 @@ export const ROLE = {
 	READER: 2,
 	GUEST: 3,
 };
+ 
