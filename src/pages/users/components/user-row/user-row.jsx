@@ -11,7 +11,7 @@ const UserRowContainer = ({
 	registeredAt,
 	roleId: userRoleId,
 	roles,
-	onUserRemove
+	onUserRemove,
 }) => {
 	const [initialRoleId, setInitialRoleId] = useState(userRoleId);
 	const [selectedRoleId, setSelectedRoleId] = useState(userRoleId);
