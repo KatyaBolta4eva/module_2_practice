@@ -52,7 +52,7 @@ const MainContainer = ({ className }) => {
 					<div className="no-post-found">Статьи не найдены</div>
 				)}
 			</div>
-			{lastPage > 1 && posts.length > 0 &&(
+			{lastPage > 1 && posts.length > 0 && (
 				<Pagination page={page} lastPage={lastPage} setPage={setPage} />
 			)}
 		</div>
@@ -63,7 +63,6 @@ export const Main = styled(MainContainer)`
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
-
 
 	& .post-list {
 		display: flex;

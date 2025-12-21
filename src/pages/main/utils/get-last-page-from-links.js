@@ -3,3 +3,4 @@ export const getLastPageFromLink = (links) => {
 
 	return result ? Number(result[1]) : 1;
 };
+  
