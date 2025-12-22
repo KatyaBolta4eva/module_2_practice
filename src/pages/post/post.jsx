@@ -6,8 +6,8 @@ import { Error, PrivateContent } from '../../components';
 import { useServerRequest } from '../../hooks';
 import { RESET_POST_DATA, loadPostAsync } from '../../actions';
 import { selectPost } from '../../selectors';
-import styled from 'styled-components';
 import { ROLE } from '../../constants';
+import styled from 'styled-components';
 
 export const PostContainer = ({ className }) => {
 	const [error, setError] = useState(null);
@@ -18,6 +18,7 @@ export const PostContainer = ({ className }) => {
 	const isEditing = !!useMatch('/post/:id/edit');
 	const requestServer = useServerRequest();
 	const post = useSelector(selectPost);
+
 
 	useLayoutEffect(() => {
 		dispatch(RESET_POST_DATA);

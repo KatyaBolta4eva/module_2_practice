@@ -13,6 +13,13 @@
       "registed_at": "2033-05-28 14:54",
       "role_id": 1,
       "id": "xHtYS-c"
+    },
+    {
+      "login": "piktuk",
+      "password": "busyasya",
+      "registed_at": "2033-05-28 00:14",
+      "role_id": 2,
+      "id": "OA1KHJY"
     }
   ],
   "roles": [
@@ -126,6 +133,13 @@
       "published_at": "2033-05-21 17:44",
       "content": "Дидиев",
       "id": 2
+    },
+    {
+      "author_id": "OA1KHJY",
+      "post_id": "001",
+      "published_at": "2033-05-20 08:46",
+      "content": "Комментарий!",
+      "id": 3
     }
   ],
   "sessions": [
@@ -150,6 +164,28 @@
         "roleId": 0
       },
       "id": 2
+    },
+    {
+      "hash": "0.67314050186238538753258353608543984591960906982422",
+      "user": {
+        "id": "OA1KHJY",
+        "login": "piktuk",
+        "password": "busyasya",
+        "registeredAt": "2033-05-28 00:14",
+        "roleId": 2
+      },
+      "id": 3
+    },
+    {
+      "hash": "0.24855362110239631601160681384499184787273406982422",
+      "user": {
+        "id": "xHtYS-c",
+        "login": "busya",
+        "password": "pauchi",
+        "registeredAt": "2033-05-28 14:54",
+        "roleId": 1
+      },
+      "id": 4
     }
   ]
 }
