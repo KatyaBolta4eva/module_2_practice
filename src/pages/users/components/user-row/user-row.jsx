@@ -33,7 +33,7 @@ const UserRowContainer = ({
 	const isSaveButtonDisabled = selectedRoleId === initialRoleId;
 
 	return (
-		<div className={className}>
+		<div className={className}>   
 			<TableRow border={true}>
 				<div className="login-column">{login}</div>
 				<div className="registered-at-column">{registeredAt}</div>
