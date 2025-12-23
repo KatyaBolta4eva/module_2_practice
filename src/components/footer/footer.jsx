@@ -21,10 +21,6 @@ const FooterContainer = ({ className }) => {
 				}
 				setTemperature(Math.round(data.current.temperature_2m));
 				setWindSpeed(data.current.wind_speed_10m);
-
-				console.log(data.latitude, data.longitude);
-				console.log('Текущая температура:', data.current.temperature_2m, '°C');
-				console.log('Скорость ветра:', data.current.wind_speed_10m, 'км/ч');
 			})
 			.catch((error) => {
 				console.error('Не удалось получить погоду:', error);
