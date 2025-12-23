@@ -1,3 +1,4 @@
+import PropTypes from 'prop-types';
 import { Link } from 'react-router-dom';
 import { Icon } from '../../../../components';
 import styled from 'styled-components';
@@ -49,7 +50,6 @@ export const PostCard = styled(PostCardContainer)`
 	margin: 20px;
 	border: 1px solid gray;
 
-
 	& img {
 		display: block;
 		width: 100%;
@@ -78,3 +78,11 @@ export const PostCard = styled(PostCardContainer)`
 		display: flex;
 	}
 `;
+
+PostCard.propTypes = {
+	id: PropTypes.string.isRequired,
+	title: PropTypes.string.isRequired,
+	imageUrl: PropTypes.string.isRequired,
+	publishedAt: PropTypes.string.isRequired,
+	commentsCount: PropTypes.number.isRequired,
+};
